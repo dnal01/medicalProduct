@@ -1,0 +1,84 @@
+HELP.md
+
+# Maven
+
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Logs
+
+*.log
+logs/
+
+# Environment files
+
+.env
+.env.*
+!.env.example
+
+# Application configs containing secrets
+
+application-local.yml
+application-local.yaml
+application-prod.yml
+application-prod.yaml
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+### STS
+
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA
+
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code
+
+.vscode/
+
+# Docker
+
+docker-data/
+*.pid
+
+# Coverage & Reports
+
+coverage/
+jacoco.exec
+
+# Java
+
+*.class
+
+# Temporary files
+
+tmp/
+temp/
+out/
+bin/
